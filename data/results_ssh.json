@@ -1,55 +1,6 @@
 {
     "images": [
         {
-            "date": "20260826",
-            "model_image": "nemo_bs_ssh_model_20260826.png",
-            "satellite_image": "ssh_l4_20260826.png",
-            "difference_image": "diff_ssh_20260826.png",
-            "validation_image": "valid_ssh.png"
-        },
-        {
-            "date": "20260827",
-            "model_image": "nemo_bs_ssh_model_20260827.png",
-            "satellite_image": "ssh_l4_20260827.png",
-            "difference_image": "diff_ssh_20260827.png",
-            "validation_image": "valid_ssh.png"
-        },
-        {
-            "date": "20260828",
-            "model_image": "nemo_bs_ssh_model_20260828.png",
-            "satellite_image": "ssh_l4_20260828.png",
-            "difference_image": "diff_ssh_20260828.png",
-            "validation_image": "valid_ssh.png"
-        },
-        {
-            "date": "20260829",
-            "model_image": "nemo_bs_ssh_model_20260829.png",
-            "satellite_image": "ssh_l4_20260829.png",
-            "difference_image": "diff_ssh_20260829.png",
-            "validation_image": "valid_ssh.png"
-        },
-        {
-            "date": "20260830",
-            "model_image": "nemo_bs_ssh_model_20260830.png",
-            "satellite_image": "ssh_l4_20260830.png",
-            "difference_image": "diff_ssh_20260830.png",
-            "validation_image": "valid_ssh.png"
-        },
-        {
-            "date": "20260831",
-            "model_image": "nemo_bs_ssh_model_20260831.png",
-            "satellite_image": "ssh_l4_20260831.png",
-            "difference_image": "diff_ssh_20260831.png",
-            "validation_image": "valid_ssh.png"
-        },
-        {
-            "date": "20260901",
-            "model_image": "nemo_bs_ssh_model_20260901.png",
-            "satellite_image": "ssh_l4_20260901.png",
-            "difference_image": "diff_ssh_20260901.png",
-            "validation_image": "valid_ssh.png"
-        },
-        {
             "date": "20260902",
             "model_image": "nemo_bs_ssh_model_20260902.png",
             "satellite_image": "ssh_l4_20260902.png",
@@ -584,15 +535,15 @@
         {
             "date": "20261119",
             "model_image": "nemo_bs_ssh_model_20261119.png",
-            "satellite_image": null,
-            "difference_image": null,
+            "satellite_image": "ssh_l4_20261119.png",
+            "difference_image": "diff_ssh_20261119.png",
             "validation_image": "valid_ssh.png"
         },
         {
             "date": "20261120",
             "model_image": "nemo_bs_ssh_model_20261120.png",
-            "satellite_image": null,
-            "difference_image": null,
+            "satellite_image": "ssh_l4_20261120.png",
+            "difference_image": "diff_ssh_20261120.png",
             "validation_image": "valid_ssh.png"
         },
         {
@@ -629,58 +580,58 @@
             "satellite_image": "ssh_l4_20261125.png",
             "difference_image": "diff_ssh_20261125.png",
             "validation_image": "valid_ssh.png"
+        },
+        {
+            "date": "20261126",
+            "model_image": "nemo_bs_ssh_model_20261126.png",
+            "satellite_image": null,
+            "difference_image": null,
+            "validation_image": "valid_ssh.png"
+        },
+        {
+            "date": "20261127",
+            "model_image": "nemo_bs_ssh_model_20261127.png",
+            "satellite_image": null,
+            "difference_image": null,
+            "validation_image": "valid_ssh.png"
+        },
+        {
+            "date": "20261128",
+            "model_image": "nemo_bs_ssh_model_20261128.png",
+            "satellite_image": "ssh_l4_20261128.png",
+            "difference_image": "diff_ssh_20261128.png",
+            "validation_image": "valid_ssh.png"
+        },
+        {
+            "date": "20261129",
+            "model_image": "nemo_bs_ssh_model_20261129.png",
+            "satellite_image": "ssh_l4_20261129.png",
+            "difference_image": "diff_ssh_20261129.png",
+            "validation_image": "valid_ssh.png"
+        },
+        {
+            "date": "20261130",
+            "model_image": "nemo_bs_ssh_model_20261130.png",
+            "satellite_image": "ssh_l4_20261130.png",
+            "difference_image": "diff_ssh_20261130.png",
+            "validation_image": "valid_ssh.png"
+        },
+        {
+            "date": "20261201",
+            "model_image": "nemo_bs_ssh_model_20261201.png",
+            "satellite_image": "ssh_l4_20261201.png",
+            "difference_image": "diff_ssh_20261201.png",
+            "validation_image": "valid_ssh.png"
+        },
+        {
+            "date": "20261202",
+            "model_image": "nemo_bs_ssh_model_20261202.png",
+            "satellite_image": "ssh_l4_20261202.png",
+            "difference_image": "diff_ssh_20261202.png",
+            "validation_image": "valid_ssh.png"
         }
     ],
     "stats": [
-        {
-            "date": "20260826",
-            "mean": -0.3717715932143259,
-            "std": 0.06641073138740826,
-            "corr": -0.030202569192337936,
-            "pixels": 21515
-        },
-        {
-            "date": "20260827",
-            "mean": -0.3860707180777519,
-            "std": 0.06687532679104526,
-            "corr": 0.027278771106139257,
-            "pixels": 21515
-        },
-        {
-            "date": "20260828",
-            "mean": -0.41241587583057426,
-            "std": 0.07103865197821385,
-            "corr": 0.1385389478657694,
-            "pixels": 21515
-        },
-        {
-            "date": "20260829",
-            "mean": 0.059273839682569975,
-            "std": 0.07434935496693555,
-            "corr": 0.20743521078015292,
-            "pixels": 21515
-        },
-        {
-            "date": "20260830",
-            "mean": 0.042347836123077374,
-            "std": 0.07855206207228643,
-            "corr": 0.22208116987590784,
-            "pixels": 21515
-        },
-        {
-            "date": "20260831",
-            "mean": 0.032977639130787925,
-            "std": 0.07844992418352674,
-            "corr": 0.26408530416179593,
-            "pixels": 21515
-        },
-        {
-            "date": "20260901",
-            "mean": 0.016486090940377004,
-            "std": 0.07543238233035565,
-            "corr": 0.27266462498355143,
-            "pixels": 21515
-        },
         {
             "date": "20260902",
             "mean": 0.002611893107004645,
@@ -1215,53 +1166,102 @@
         },
         {
             "date": "20261119",
-            "mean": 0.04021941679234169,
-            "std": 0.11364537673517429,
-            "corr": 0.1086860753173771,
+            "mean": -0.009121550566524998,
+            "std": 0.10573791471338169,
+            "corr": 0.28422754137976014,
             "pixels": 21515
         },
         {
             "date": "20261120",
-            "mean": 0.09855114424648367,
-            "std": 0.10134266527127746,
-            "corr": 0.28356091073912726,
+            "mean": 0.012081164931096754,
+            "std": 0.11188534723872685,
+            "corr": 0.3144194621005523,
             "pixels": 21515
         },
         {
             "date": "20261121",
-            "mean": 0.09855114424648367,
-            "std": 0.10134266527127746,
-            "corr": 0.18580543029155225,
+            "mean": 0.0071300332908363975,
+            "std": 0.10800121214965673,
+            "corr": 0.21918256842104336,
             "pixels": 21515
         },
         {
             "date": "20261122",
-            "mean": 0.09855114424648367,
-            "std": 0.10134266527127746,
-            "corr": 0.12208260718571277,
+            "mean": 0.0071300332908363975,
+            "std": 0.10800121214965673,
+            "corr": 0.1577359356912305,
             "pixels": 21515
         },
         {
             "date": "20261123",
-            "mean": 0.09855114424648367,
-            "std": 0.10134266527127746,
-            "corr": 0.1600056037028404,
+            "mean": 0.0071300332908363975,
+            "std": 0.10800121214965673,
+            "corr": 0.169466590457444,
             "pixels": 21515
         },
         {
             "date": "20261124",
-            "mean": 0.08467964406090518,
-            "std": 0.10312912635261211,
-            "corr": 0.2801616516528788,
+            "mean": 0.0071300332908363975,
+            "std": 0.10800121214965673,
+            "corr": 0.37484917859831673,
             "pixels": 21515
         },
         {
             "date": "20261125",
-            "mean": 0.08667189697340535,
-            "std": 0.09501514828048996,
-            "corr": 0.07265860754917361,
+            "mean": 0.1355791043409313,
+            "std": 0.11126433604409645,
+            "corr": -0.2253364788863392,
+            "pixels": 21515
+        },
+        {
+            "date": "20261126",
+            "mean": 0.1355791043409313,
+            "std": 0.11126433604409645,
+            "corr": -0.28619146289140696,
+            "pixels": 21515
+        },
+        {
+            "date": "20261127",
+            "mean": 0.1355791043409313,
+            "std": 0.11126433604409645,
+            "corr": -0.32789988575695056,
+            "pixels": 21515
+        },
+        {
+            "date": "20261128",
+            "mean": 0.1355791043409313,
+            "std": 0.11126433604409645,
+            "corr": -0.18296461256298463,
+            "pixels": 21515
+        },
+        {
+            "date": "20261129",
+            "mean": 0.17690190133568728,
+            "std": 0.12379578306490381,
+            "corr": 0.02034277944511019,
+            "pixels": 21515
+        },
+        {
+            "date": "20261130",
+            "mean": 0.2568506093593461,
+            "std": 0.11495094721169795,
+            "corr": 0.04667556843342832,
+            "pixels": 21515
+        },
+        {
+            "date": "20261201",
+            "mean": 0.28714298457618537,
+            "std": 0.10321709309601387,
+            "corr": 0.3542280567838463,
+            "pixels": 21515
+        },
+        {
+            "date": "20261202",
+            "mean": 0.2918851491786242,
+            "std": 0.09840681049230755,
+            "corr": 0.41351913632554554,
             "pixels": 21515
         }
     ],
-    "last_update": "2026-11-25 12:28:47"
+    "last_update": "2026-12-02 11:14:06"
 }

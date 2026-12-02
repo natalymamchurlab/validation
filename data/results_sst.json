@@ -1,55 +1,6 @@
 {
     "images": [
         {
-            "date": "20260828",
-            "model_image": "nemo_bs_temp_20260828.png",
-            "satellite_image": "temp_l3_20260828.png",
-            "difference_image": "diff_sst_20260828.png",
-            "validation_image": "valid_sst.png"
-        },
-        {
-            "date": "20260829",
-            "model_image": "nemo_bs_temp_20260829.png",
-            "satellite_image": "temp_l3_20260829.png",
-            "difference_image": "diff_sst_20260829.png",
-            "validation_image": "valid_sst.png"
-        },
-        {
-            "date": "20260830",
-            "model_image": "nemo_bs_temp_20260830.png",
-            "satellite_image": "temp_l3_20260830.png",
-            "difference_image": "diff_sst_20260830.png",
-            "validation_image": "valid_sst.png"
-        },
-        {
-            "date": "20260831",
-            "model_image": "nemo_bs_temp_20260831.png",
-            "satellite_image": "temp_l3_20260831.png",
-            "difference_image": "diff_sst_20260831.png",
-            "validation_image": "valid_sst.png"
-        },
-        {
-            "date": "20260901",
-            "model_image": "nemo_bs_temp_20260901.png",
-            "satellite_image": "temp_l3_20260901.png",
-            "difference_image": "diff_sst_20260901.png",
-            "validation_image": "valid_sst.png"
-        },
-        {
-            "date": "20260902",
-            "model_image": "nemo_bs_temp_20260902.png",
-            "satellite_image": "temp_l3_20260902.png",
-            "difference_image": "diff_sst_20260902.png",
-            "validation_image": "valid_sst.png"
-        },
-        {
-            "date": "20260903",
-            "model_image": "nemo_bs_temp_20260903.png",
-            "satellite_image": "temp_l3_20260903.png",
-            "difference_image": "diff_sst_20260903.png",
-            "validation_image": "valid_sst.png"
-        },
-        {
             "date": "20260904",
             "model_image": "nemo_bs_temp_20260904.png",
             "satellite_image": "temp_l3_20260904.png",
@@ -629,58 +580,58 @@
             "satellite_image": "temp_l3_20261125.png",
             "difference_image": "diff_sst_20261125.png",
             "validation_image": "valid_sst.png"
+        },
+        {
+            "date": "20261126",
+            "model_image": "nemo_bs_temp_20261126.png",
+            "satellite_image": "temp_l3_20261126.png",
+            "difference_image": "diff_sst_20261126.png",
+            "validation_image": "valid_sst.png"
+        },
+        {
+            "date": "20261127",
+            "model_image": "nemo_bs_temp_20261127.png",
+            "satellite_image": "temp_l3_20261127.png",
+            "difference_image": "diff_sst_20261127.png",
+            "validation_image": "valid_sst.png"
+        },
+        {
+            "date": "20261128",
+            "model_image": "nemo_bs_temp_20261128.png",
+            "satellite_image": "temp_l3_20261128.png",
+            "difference_image": "diff_sst_20261128.png",
+            "validation_image": "valid_sst.png"
+        },
+        {
+            "date": "20261129",
+            "model_image": "nemo_bs_temp_20261129.png",
+            "satellite_image": "temp_l3_20261129.png",
+            "difference_image": "diff_sst_20261129.png",
+            "validation_image": "valid_sst.png"
+        },
+        {
+            "date": "20261130",
+            "model_image": "nemo_bs_temp_20261130.png",
+            "satellite_image": "temp_l3_20261130.png",
+            "difference_image": "diff_sst_20261130.png",
+            "validation_image": "valid_sst.png"
+        },
+        {
+            "date": "20261201",
+            "model_image": "nemo_bs_temp_20261201.png",
+            "satellite_image": "temp_l3_20261201.png",
+            "difference_image": "diff_sst_20261201.png",
+            "validation_image": "valid_sst.png"
+        },
+        {
+            "date": "20261202",
+            "model_image": "nemo_bs_temp_20261202.png",
+            "satellite_image": "temp_l3_20261202.png",
+            "difference_image": "diff_sst_20261202.png",
+            "validation_image": "valid_sst.png"
         }
     ],
     "stats": [
-        {
-            "date": "20260828",
-            "mean": 0.21304351091384888,
-            "std": 0.5190799236297607,
-            "corr": 0.9167221222813018,
-            "pixels": 15887
-        },
-        {
-            "date": "20260829",
-            "mean": 0.321419894695282,
-            "std": 0.6576508283615112,
-            "corr": 0.7586341620735351,
-            "pixels": 13927
-        },
-        {
-            "date": "20260830",
-            "mean": 0.26683640480041504,
-            "std": 0.904825747013092,
-            "corr": 0.6334737195750644,
-            "pixels": 16010
-        },
-        {
-            "date": "20260831",
-            "mean": 0.09922344237565994,
-            "std": 0.8240222334861755,
-            "corr": 0.7815949594527293,
-            "pixels": 18275
-        },
-        {
-            "date": "20260901",
-            "mean": 0.08915824443101883,
-            "std": 0.6273784637451172,
-            "corr": 0.8491351665943195,
-            "pixels": 18215
-        },
-        {
-            "date": "20260902",
-            "mean": 0.0966748595237732,
-            "std": 0.455739825963974,
-            "corr": 0.9060205831231052,
-            "pixels": 18753
-        },
-        {
-            "date": "20260903",
-            "mean": 0.02709985338151455,
-            "std": 0.37345176935195923,
-            "corr": 0.9305984534154831,
-            "pixels": 18842
-        },
         {
             "date": "20260904",
             "mean": 0.009716580621898174,
@@ -1229,39 +1180,88 @@
         },
         {
             "date": "20261121",
-            "mean": 0.45341789722442627,
-            "std": 0.4225475788116455,
-            "corr": 0.9476516901235192,
+            "mean": 0.45324546098709106,
+            "std": 0.4225797653198242,
+            "corr": 0.9476435413860201,
             "pixels": 12037
         },
         {
             "date": "20261122",
-            "mean": 0.4245980978012085,
-            "std": 0.41187113523483276,
-            "corr": 0.9500493879446835,
+            "mean": 0.4248679280281067,
+            "std": 0.41189104318618774,
+            "corr": 0.9500391575979816,
             "pixels": 17239
         },
         {
             "date": "20261123",
-            "mean": 0.3891475200653076,
-            "std": 0.46499478816986084,
-            "corr": 0.9661234078385563,
+            "mean": 0.3897935152053833,
+            "std": 0.464569628238678,
+            "corr": 0.9661888712017845,
             "pixels": 9153
         },
         {
             "date": "20261124",
-            "mean": 0.5245676040649414,
-            "std": 0.36904585361480713,
-            "corr": 0.9783375117126484,
+            "mean": 0.5048863291740417,
+            "std": 0.3564656674861908,
+            "corr": 0.9800211299155605,
             "pixels": 1887
         },
         {
             "date": "20261125",
-            "mean": 0.5939688682556152,
-            "std": 0.4457675814628601,
-            "corr": 0.9654130128681587,
+            "mean": 0.5414994955062866,
+            "std": 0.41952449083328247,
+            "corr": 0.9693774582047882,
             "pixels": 6834
+        },
+        {
+            "date": "20261126",
+            "mean": 0.43191099166870117,
+            "std": 0.4403993487358093,
+            "corr": 0.9652870945608607,
+            "pixels": 12939
+        },
+        {
+            "date": "20261127",
+            "mean": 0.5203801393508911,
+            "std": 0.5088793039321899,
+            "corr": 0.8920653937964254,
+            "pixels": 9326
+        },
+        {
+            "date": "20261128",
+            "mean": -0.005801854655146599,
+            "std": 0.3861583173274994,
+            "corr": 0.7631773319758244,
+            "pixels": 719
+        },
+        {
+            "date": "20261129",
+            "mean": -0.45924633741378784,
+            "std": 0.5328958630561829,
+            "corr": 0.9826479093432573,
+            "pixels": 104
+        },
+        {
+            "date": "20261130",
+            "mean": 0.29969117045402527,
+            "std": 0.7408947348594666,
+            "corr": 0.9905628837771256,
+            "pixels": 218
+        },
+        {
+            "date": "20261201",
+            "mean": 0.28702300786972046,
+            "std": 0.7908986210823059,
+            "corr": 0.9856407327365225,
+            "pixels": 538
+        },
+        {
+            "date": "20261202",
+            "mean": -0.03885812684893608,
+            "std": 0.7836308479309082,
+            "corr": 0.9783874042091147,
+            "pixels": 2010
         }
     ],
-    "last_update": "2026-11-25 12:31:11"
+    "last_update": "2026-12-02 11:16:45"
 }
