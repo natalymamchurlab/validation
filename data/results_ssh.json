@@ -1,55 +1,6 @@
 {
     "images": [
         {
-            "date": "20260907",
-            "model_image": "nemo_bs_ssh_model_20260907.png",
-            "satellite_image": "ssh_l4_20260907.png",
-            "difference_image": "diff_ssh_20260907.png",
-            "validation_image": "valid_ssh.png"
-        },
-        {
-            "date": "20260908",
-            "model_image": "nemo_bs_ssh_model_20260908.png",
-            "satellite_image": null,
-            "difference_image": null,
-            "validation_image": "valid_ssh.png"
-        },
-        {
-            "date": "20260909",
-            "model_image": "nemo_bs_ssh_model_20260909.png",
-            "satellite_image": "ssh_l4_20260909.png",
-            "difference_image": "diff_ssh_20260909.png",
-            "validation_image": "valid_ssh.png"
-        },
-        {
-            "date": "20260910",
-            "model_image": "nemo_bs_ssh_model_20260910.png",
-            "satellite_image": "ssh_l4_20260910.png",
-            "difference_image": "diff_ssh_20260910.png",
-            "validation_image": "valid_ssh.png"
-        },
-        {
-            "date": "20260911",
-            "model_image": "nemo_bs_ssh_model_20260911.png",
-            "satellite_image": "ssh_l4_20260911.png",
-            "difference_image": "diff_ssh_20260911.png",
-            "validation_image": "valid_ssh.png"
-        },
-        {
-            "date": "20260912",
-            "model_image": "nemo_bs_ssh_model_20260912.png",
-            "satellite_image": "ssh_l4_20260912.png",
-            "difference_image": "diff_ssh_20260912.png",
-            "validation_image": "valid_ssh.png"
-        },
-        {
-            "date": "20260913",
-            "model_image": "nemo_bs_ssh_model_20260913.png",
-            "satellite_image": "ssh_l4_20260913.png",
-            "difference_image": "diff_ssh_20260913.png",
-            "validation_image": "valid_ssh.png"
-        },
-        {
             "date": "20260914",
             "model_image": "nemo_bs_ssh_model_20260914.png",
             "satellite_image": "ssh_l4_20260914.png",
@@ -605,8 +556,8 @@
         {
             "date": "20261204",
             "model_image": "nemo_bs_ssh_model_20261204.png",
-            "satellite_image": null,
-            "difference_image": null,
+            "satellite_image": "ssh_l4_20261204.png",
+            "difference_image": "diff_ssh_20261204.png",
             "validation_image": "valid_ssh.png"
         },
         {
@@ -629,58 +580,58 @@
             "satellite_image": "ssh_l4_20261207.png",
             "difference_image": "diff_ssh_20261207.png",
             "validation_image": "valid_ssh.png"
+        },
+        {
+            "date": "20261208",
+            "model_image": "nemo_bs_ssh_model_20261208.png",
+            "satellite_image": null,
+            "difference_image": null,
+            "validation_image": "valid_ssh.png"
+        },
+        {
+            "date": "20261209",
+            "model_image": "nemo_bs_ssh_model_20261209.png",
+            "satellite_image": null,
+            "difference_image": null,
+            "validation_image": "valid_ssh.png"
+        },
+        {
+            "date": "20261210",
+            "model_image": "nemo_bs_ssh_model_20261210.png",
+            "satellite_image": null,
+            "difference_image": null,
+            "validation_image": "valid_ssh.png"
+        },
+        {
+            "date": "20261211",
+            "model_image": "nemo_bs_ssh_model_20261211.png",
+            "satellite_image": null,
+            "difference_image": null,
+            "validation_image": "valid_ssh.png"
+        },
+        {
+            "date": "20261212",
+            "model_image": "nemo_bs_ssh_model_20261212.png",
+            "satellite_image": "ssh_l4_20261212.png",
+            "difference_image": "diff_ssh_20261212.png",
+            "validation_image": "valid_ssh.png"
+        },
+        {
+            "date": "20261213",
+            "model_image": "nemo_bs_ssh_model_20261213.png",
+            "satellite_image": "ssh_l4_20261213.png",
+            "difference_image": "diff_ssh_20261213.png",
+            "validation_image": "valid_ssh.png"
+        },
+        {
+            "date": "20261214",
+            "model_image": "nemo_bs_ssh_model_20261214.png",
+            "satellite_image": "ssh_l4_20261214.png",
+            "difference_image": "diff_ssh_20261214.png",
+            "validation_image": "valid_ssh.png"
         }
     ],
     "stats": [
-        {
-            "date": "20260907",
-            "mean": -0.006629836683217165,
-            "std": 0.0856154511224725,
-            "corr": -0.19798048923208675,
-            "pixels": 21515
-        },
-        {
-            "date": "20260908",
-            "mean": -0.006629836683217165,
-            "std": 0.0856154511224725,
-            "corr": -0.15099645522319374,
-            "pixels": 21515
-        },
-        {
-            "date": "20260909",
-            "mean": -0.006629836683217165,
-            "std": 0.0856154511224725,
-            "corr": -0.1218921625873472,
-            "pixels": 21515
-        },
-        {
-            "date": "20260910",
-            "mean": -0.011788553432728745,
-            "std": 0.08044605048031767,
-            "corr": -0.26897131482923564,
-            "pixels": 21515
-        },
-        {
-            "date": "20260911",
-            "mean": 0.014606379480782266,
-            "std": 0.07269185431671157,
-            "corr": -0.14131496968495383,
-            "pixels": 21515
-        },
-        {
-            "date": "20260912",
-            "mean": 0.010618532466500734,
-            "std": 0.07571656918223531,
-            "corr": -0.22230335256203426,
-            "pixels": 21515
-        },
-        {
-            "date": "20260913",
-            "mean": -0.0044672969399241315,
-            "std": 0.07463418865669762,
-            "corr": -0.24516655011040087,
-            "pixels": 21515
-        },
         {
             "date": "20260914",
             "mean": -0.0026873199040310753,
@@ -1215,37 +1166,37 @@
         },
         {
             "date": "20261201",
-            "mean": 0.11940429577200948,
-            "std": 0.11455874828105429,
-            "corr": 0.07159584090312456,
+            "mean": 0.06801937452926732,
+            "std": 0.08731930383082037,
+            "corr": 0.5791280669065149,
             "pixels": 21515
         },
         {
             "date": "20261202",
-            "mean": 0.22816667944246913,
-            "std": 0.08867268765348865,
-            "corr": 0.6012577625245041,
+            "mean": 0.1043413262734168,
+            "std": 0.08422782647022793,
+            "corr": 0.5936893527718446,
             "pixels": 21515
         },
         {
             "date": "20261203",
-            "mean": 0.22816667944246913,
-            "std": 0.08867268765348865,
-            "corr": 0.4595675027592072,
+            "mean": 0.12929475558383394,
+            "std": 0.08615058489290978,
+            "corr": 0.49024183681837996,
             "pixels": 21515
         },
         {
             "date": "20261204",
-            "mean": 0.26174586020473173,
-            "std": 0.0791326848480148,
-            "corr": 0.31982439167244503,
+            "mean": 0.14449170073355172,
+            "std": 0.08330025944600522,
+            "corr": 0.38732188226532793,
             "pixels": 21515
         },
         {
             "date": "20261205",
-            "mean": 0.26174586020473173,
-            "std": 0.0791326848480148,
-            "corr": 0.42270604347181034,
+            "mean": 0.1476310005112964,
+            "std": 0.07061430513247155,
+            "corr": 0.5328463848130878,
             "pixels": 21515
         },
         {
@@ -1257,11 +1208,60 @@
         },
         {
             "date": "20261207",
-            "mean": 0.2725689830622036,
-            "std": 0.08746714911365605,
-            "corr": 0.4551606119928135,
+            "mean": 0.1476310005112964,
+            "std": 0.07061430513247155,
+            "corr": 0.49134309432523926,
+            "pixels": 21515
+        },
+        {
+            "date": "20261208",
+            "mean": 0.1476310005112964,
+            "std": 0.07061430513247155,
+            "corr": 0.34575131136968185,
+            "pixels": 21515
+        },
+        {
+            "date": "20261209",
+            "mean": 0.19627826237159504,
+            "std": 0.10046463971217004,
+            "corr": 0.4381371195402041,
+            "pixels": 21515
+        },
+        {
+            "date": "20261210",
+            "mean": 0.19627826237159504,
+            "std": 0.10046463971217004,
+            "corr": 0.4015394654888292,
+            "pixels": 21515
+        },
+        {
+            "date": "20261211",
+            "mean": 0.19627826237159504,
+            "std": 0.10046463971217004,
+            "corr": 0.2822580699442934,
+            "pixels": 21515
+        },
+        {
+            "date": "20261212",
+            "mean": 0.19627826237159504,
+            "std": 0.10046463971217004,
+            "corr": 0.13791892905949224,
+            "pixels": 21515
+        },
+        {
+            "date": "20261213",
+            "mean": 0.17052586693448968,
+            "std": 0.09278642654035803,
+            "corr": 0.4329643273635211,
+            "pixels": 21515
+        },
+        {
+            "date": "20261214",
+            "mean": 0.14753372238505694,
+            "std": 0.09409617559443216,
+            "corr": 0.5983227506351841,
             "pixels": 21515
         }
     ],
-    "last_update": "2026-12-09 13:00:45"
+    "last_update": "2026-12-14 11:27:49"
 }
